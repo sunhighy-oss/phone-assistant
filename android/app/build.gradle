@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'local.phone.assistant'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.phone.assistant'
+        minSdk 22
+        targetSdk 28
+        versionCode 4
+        versionName '0.4.0-oss1'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint {
+        // Local device build, not a Google Play release. Keep all other errors fatal.
+        warning 'ExpiredTargetSdkVersion'
+    }
+}

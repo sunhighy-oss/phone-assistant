@@ -1,0 +1,355 @@
+{
+  "source_project": "phone-assistant local author workspace",
+  "export_version": "v0.1.0",
+  "files": [
+    {
+      "source": "assistant/__init__.py",
+      "exported_as": "assistant/__init__.py",
+      "source_sha256": "f901fc11ccf4f536785a14799ea565caa5afa7c22f125a09ac2d86f42d0a19be"
+    },
+    {
+      "source": "assistant/config.py",
+      "exported_as": "assistant/config.py",
+      "source_sha256": "0acc15f134375d619508e89fc445b5565a3d2bb07e4cd19f4e617ccc3d77f5d0"
+    },
+    {
+      "source": "assistant/control.py",
+      "exported_as": "assistant/control.py",
+      "source_sha256": "3682ea6b280d254442725c65c58984698c7e6b07a05c8b4e0269ea2cceee47c9"
+    },
+    {
+      "source": "assistant/core.py",
+      "exported_as": "assistant/core.py",
+      "source_sha256": "d698df9ee7aa067a94316efb6a37fdd55463591dfd28f473ddf34260f6457e5a"
+    },
+    {
+      "source": "assistant/imaging.py",
+      "exported_as": "assistant/imaging.py",
+      "source_sha256": "fa83c0af58639873fec5eb6b34632528178d4227db35086277dde2d76482665f"
+    },
+    {
+      "source": "assistant/media.py",
+      "exported_as": "assistant/media.py",
+      "source_sha256": "8337408e9b7a41fc66898d04307bddbbd2f59d670beedc10ba2896cac6052171"
+    },
+    {
+      "source": "assistant/reading.py",
+      "exported_as": "assistant/reading.py",
+      "source_sha256": "caf1a35be1c570cefbea86c4c84d97021a664e864237864418ded6761d7f78e5"
+    },
+    {
+      "source": "assistant/request.py",
+      "exported_as": "assistant/request.py",
+      "source_sha256": "89313754262b6016e5ab0920a72cb01835898cfc020bf96f3f7fe43cbee4cf51"
+    },
+    {
+      "source": "assistant/selection.py",
+      "exported_as": "assistant/selection.py",
+      "source_sha256": "ec70fdcad0f6163e39cab11d4659ed219da9f4dd020711d1ab5e69f0d18df466"
+    },
+    {
+      "source": "assistant/server.py",
+      "exported_as": "assistant/server.py",
+      "source_sha256": "b841bba1ecd38eb6c12249e0e0b4a410ca70848dfc4f004820ae6dc3119e6865"
+    },
+    {
+      "source": "assistant/vision.py",
+      "exported_as": "assistant/vision.py",
+      "source_sha256": "e207162d37f13ed95e9931c1123951e343257fcd7a9f548d9222b312fcf423c3"
+    },
+    {
+      "source": "assistant/wake.py",
+      "exported_as": "assistant/wake.py",
+      "source_sha256": "b6dbb7f3a4937720ce954f841d48049ea70154ee9bbaab66fcd7c67bac9f8d24"
+    },
+    {
+      "source": "web/app.js",
+      "exported_as": "web/app.js",
+      "source_sha256": "345e78effa1b0ededb8920c198e0a2ceed26808f0978a95ebd3512d4ec5a2f28"
+    },
+    {
+      "source": "web/index.html",
+      "exported_as": "web/index.html",
+      "source_sha256": "748f08f3becb0c778248de3a5f04756231d0c51c665965fe31cddc5fb4b81e83"
+    },
+    {
+      "source": "web/style.css",
+      "exported_as": "web/style.css",
+      "source_sha256": "f2ae13729ddd436a0ad6f6aa4db6acc63d5bc7db6b1a00360f7fe79893f3ffd0"
+    },
+    {
+      "source": "android/app/build.gradle",
+      "exported_as": "android/app/build.gradle",
+      "source_sha256": "664277800900a9cfc9ee231d9bb6e967f915507e7e7e775db86e8e036dee171e"
+    },
+    {
+      "source": "android/app/src/main/AndroidManifest.xml",
+      "exported_as": "android/app/src/main/AndroidManifest.xml",
+      "source_sha256": "80268dabca4e45cf141116155b86217b1923ef64d507fa0743905b62a0209b08"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ApiClient.java",
+      "exported_as": "android/app/src/main/java/local/phone/assistant/ApiClient.java",
+      "source_sha256": "0338eec82e92bcd23bef496b14ae837bad986ad5f7c46854d1795e051adfc314"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/CameraPreview.java",
+      "exported_as": "android/app/src/main/java/local/phone/assistant/CameraPreview.java",
+      "source_sha256": "e6004e3dec878b5759ca2c1b8d56b3a3a24b64e714c6cf3daac01be82f447b12"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/MainActivity.java",
+      "exported_as": "android/app/src/main/java/local/phone/assistant/MainActivity.java",
+      "source_sha256": "d483d4ee0ba660676ca34e10e9906d208413b1c7b3aa148416b2860600a6bd5c"
+    },
+    {
+      "source": "android/app/src/main/java/local/phone/assistant/ReaderActivity.java",
+      "exported_as": "android/app/src/main/java/local/phone/assistant/ReaderActivity.java",
+      "source_sha256": "d77ae8783f6f22815a7800bbcc8eed49c7576f4bdf4e74ad79ffdf9e356da5f4"
+    },
+    {
+      "source": "android/app/src/main/res/drawable/ic_assistant.xml",
+      "exported_as": "android/app/src/main/res/drawable/ic_assistant.xml",
+      "source_sha256": "65fa21ae66cd36af74e04fc839369981f7e99115b4ec7af1e92e900a2bb6faee"
+    },
+    {
+      "source": "android/app/src/main/res/values/styles.xml",
+      "exported_as": "android/app/src/main/res/values/styles.xml",
+      "source_sha256": "216da645e1311619f38c4b3adfeacbee9ea9b4dbc8af3b7b703baa14737a22ca"
+    },
+    {
+      "source": "android/build.gradle",
+      "exported_as": "android/build.gradle",
+      "source_sha256": "8ebf0602839be8fd4c06f07a93e45da6b4a04444fa1b38df8b9def9c1b5c8032"
+    },
+    {
+      "source": "android/gradle.properties",
+      "exported_as": "android/gradle.properties",
+      "source_sha256": "4667473ab79d19d7b6d3f7c341c798a60b413fa3aa08587ce81809a58c797904"
+    },
+    {
+      "source": "android/settings.gradle",
+      "exported_as": "android/settings.gradle",
+      "source_sha256": "5c3e280a7c0d138fe41bc402d1b137a968a29904ac750415516b7fc9c4d4a47c"
+    },
+    {
+      "source": "scripts/adb-device.py",
+      "exported_as": "scripts/adb-device.py",
+      "source_sha256": "1032aab4221d69d193b351f8c0f264650968a90bbe649e0d475b7a3e33fb37a3"
+    },
+    {
+      "source": "scripts/adb-vision-report.py",
+      "exported_as": "scripts/adb-vision-report.py",
+      "source_sha256": "ad219cbf49b7c662fe460b15c85f73726f7034d296d2f328127f02257adc9a1f"
+    },
+    {
+      "source": "scripts/adb-vision.py",
+      "exported_as": "scripts/adb-vision.py",
+      "source_sha256": "1c231ab532d6b58c66f4d598cf8214ecb6d35e7a911c8812cacd9382b34ba2e6"
+    },
+    {
+      "source": "scripts/android-build.py",
+      "exported_as": "scripts/android-build.py",
+      "source_sha256": "f6b3082408365fcfdada181c172f29c1094a7ff5c73a2f4834f2a244e94730bd"
+    },
+    {
+      "source": "scripts/apply-update.py",
+      "exported_as": "scripts/apply-update.py",
+      "source_sha256": "249ad8684e30ddcb73199049f2605a9b3c0ed75ff13bb387902552891a590992"
+    },
+    {
+      "source": "scripts/asr-server.sh",
+      "exported_as": "scripts/asr-server.sh",
+      "source_sha256": "4e2435343f03e34e57952e2dc7b75b1d98654397bb2405bef1500bf1f6fefa3b"
+    },
+    {
+      "source": "scripts/benchmark-asr.py",
+      "exported_as": "scripts/benchmark-asr.py",
+      "source_sha256": "490cabd621255ffd344fb3276dd6ae2713b6bd4d88680968d387a45734ba995a"
+    },
+    {
+      "source": "scripts/build-apk.sh",
+      "exported_as": "scripts/build-apk.sh",
+      "source_sha256": "a62553496ac33f48d9ba601fd125634642d69bf4aa3664f03591cd97f52db162"
+    },
+    {
+      "source": "scripts/dependencies.py",
+      "exported_as": "scripts/dependencies.py",
+      "source_sha256": "b3ab7c86957da5c3902e901ea7dc92e5776bea4eb952f6568871d02b1c64f70e"
+    },
+    {
+      "source": "scripts/doctor.py",
+      "exported_as": "scripts/doctor.py",
+      "source_sha256": "1c594759d29799eb7dc2a3f75bb44f016cb3d8ba89b99ed52837deac76634918"
+    },
+    {
+      "source": "scripts/install-ocr-data.py",
+      "exported_as": "scripts/install-ocr-data.py",
+      "source_sha256": "712806e230ec52f3cba5aefb31d2a9fa1d95b5902386ca11196f2a609df87fa4"
+    },
+    {
+      "source": "scripts/install-reading-support.sh",
+      "exported_as": "scripts/install-reading-support.sh",
+      "source_sha256": "95f36ccc713e090865f3b8dea142ee2723753ae48e90566e87e1eca3b86a8d7f"
+    },
+    {
+      "source": "scripts/install-termux-boot.py",
+      "exported_as": "scripts/install-termux-boot.py",
+      "source_sha256": "5eae7c772321b0b649abeeeb82d3a537af7aea676109cf20c2f3a542bdfca7da"
+    },
+    {
+      "source": "scripts/install-text-support.sh",
+      "exported_as": "scripts/install-text-support.sh",
+      "source_sha256": "7a03b47ff178984dd44164a9b0b4536bd98d6ad0b6e99ae5adffba16c3ca88eb"
+    },
+    {
+      "source": "scripts/install-vision.py",
+      "exported_as": "scripts/install-vision.py",
+      "source_sha256": "230c227d17ea7f8ed44b5ac97312856abe9412193c73134ff8de2e0e1fa1fc86"
+    },
+    {
+      "source": "scripts/package.py",
+      "exported_as": "scripts/package.py",
+      "source_sha256": "b894cd354afe95f44a2a5418ef6ec9a143f5b6c4ea118468642ebcced71d6d27"
+    },
+    {
+      "source": "scripts/service.sh",
+      "exported_as": "scripts/service.sh",
+      "source_sha256": "5dc6ea844531375a34d162f5b8af795890adfff40ed9c102a3e43dd2b83d7598"
+    },
+    {
+      "source": "scripts/setup-reader-vision.sh",
+      "exported_as": "scripts/setup-reader-vision.sh",
+      "source_sha256": "2e4f93f1cde8e069cb31b06db4ff39d09bed0f750994cd84b8b0ac7a468b5338"
+    },
+    {
+      "source": "scripts/setup-startup.py",
+      "exported_as": "scripts/setup-startup.py",
+      "source_sha256": "ff61c349a65ea69bde85776f7baabc901066215a3690b4923772f5343e39c9ab"
+    },
+    {
+      "source": "scripts/verify-app.py",
+      "exported_as": "scripts/verify-app.py",
+      "source_sha256": "15bd1e53d3fb2c29f9fd3063e604753201c6d8f8853ac3a1f5f8110078f48718"
+    },
+    {
+      "source": "scripts/verify-startup.py",
+      "exported_as": "scripts/verify-startup.py",
+      "source_sha256": "1ddba46808909d39068392788f97e55f3b87e45153013cdebeb2e8ac8063fd3c"
+    },
+    {
+      "source": "tests/test_adb_script.py",
+      "exported_as": "tests/test_adb_script.py",
+      "source_sha256": "7234389bcbbd4534c2815c40534dd08ddac94a82f45a17756a168db7ae2324c2"
+    },
+    {
+      "source": "tests/test_android_build.py",
+      "exported_as": "tests/test_android_build.py",
+      "source_sha256": "3d1890877f22f780235b18e1fa400f4a08a579fabb6676fce29e3f993e8f1d83"
+    },
+    {
+      "source": "tests/test_core.py",
+      "exported_as": "tests/test_core.py",
+      "source_sha256": "34676527e8841673114b02d55f41a4cd4168c402a1c4a1e0359e94b3cc3c8724"
+    },
+    {
+      "source": "tests/test_http.py",
+      "exported_as": "tests/test_http.py",
+      "source_sha256": "7a6b6811401e4186bafbff5d8799c3159a3d8cf7b4fdb11f2469f34bf8901bfc"
+    },
+    {
+      "source": "tests/test_http_memory.py",
+      "exported_as": "tests/test_http_memory.py",
+      "source_sha256": "5982fd937e65391f1e7ae851ef0ba32641252dffe5e0b15fdd3b10d4a733a4f0"
+    },
+    {
+      "source": "tests/test_imaging.py",
+      "exported_as": "tests/test_imaging.py",
+      "source_sha256": "fd26a7e08c1ca08bb7983071d6008282c59571be18c52bbde87ceb4bb95e0d70"
+    },
+    {
+      "source": "tests/test_install_boot.py",
+      "exported_as": "tests/test_install_boot.py",
+      "source_sha256": "e2e96734fb11deb3cf175539d7ae1ae1e87c7338e5c57065c26353c211199263"
+    },
+    {
+      "source": "tests/test_media.py",
+      "exported_as": "tests/test_media.py",
+      "source_sha256": "97f4efbe4fc04dfba8c58344523863ef241b0327f6482fe072d2c5948622dd5f"
+    },
+    {
+      "source": "tests/test_reading.py",
+      "exported_as": "tests/test_reading.py",
+      "source_sha256": "a8e05390aaaaf2fec04470f0c47e166a5c3ea0c7001f3071a56bc74b22d82437"
+    },
+    {
+      "source": "tests/test_selection.py",
+      "exported_as": "tests/test_selection.py",
+      "source_sha256": "7b832d81780b16a3818b8379796fefa2a04d3b97014b168343fe98fa5f0aadcd"
+    },
+    {
+      "source": "tests/test_update.py",
+      "exported_as": "tests/test_update.py",
+      "source_sha256": "01c03859d8fbbff9d14762e585e3125301c8f9b1974abc5d764b3985772175e2"
+    },
+    {
+      "source": "tests/test_verify_startup.py",
+      "exported_as": "tests/test_verify_startup.py",
+      "source_sha256": "3a3791f63bd57c9f770c67c012adf6c8c787043cf75aa3cd38f5b23f69e44bbc"
+    },
+    {
+      "source": "tests/test_vision.py",
+      "exported_as": "tests/test_vision.py",
+      "source_sha256": "6acb41e51fae493676d58aac68b3060df3860390660a0875e04dd464496ac14a"
+    },
+    {
+      "source": "tests/test_vision_diagnostics.py",
+      "exported_as": "tests/test_vision_diagnostics.py",
+      "source_sha256": "fb0ca3259c4f6057c3a22a58c2192ddea0dbde3f142bdc40d67db1a32302a283"
+    },
+    {
+      "source": "tests/test_vision_install.py",
+      "exported_as": "tests/test_vision_install.py",
+      "source_sha256": "e17b6a5d7bd7d84e0a8364c1f0e776a5084306140baba2a161473802b512d859"
+    },
+    {
+      "source": "tests/test_wake_startup.py",
+      "exported_as": "tests/test_wake_startup.py",
+      "source_sha256": "9f324f281a5c2ebca01b6d24c437f6df836ad5d2a3955a7c6e84355cff5f9607"
+    },
+    {
+      "source": "tests/test_word_reverse.py",
+      "exported_as": "tests/test_word_reverse.py",
+      "source_sha256": "3dbf811e93e7ebf0262a7f7e54cd4d2dc56e6cf673820f38a15aaeb9cc5d3196"
+    },
+    {
+      "source": "tests/web-camera.test.js",
+      "exported_as": "tests/web-camera.test.js",
+      "source_sha256": "a60c41f71eaf4bee0eab17581ea42059ff53249b08e7b266e60ba444de476447"
+    },
+    {
+      "source": "install.sh",
+      "exported_as": "install.sh",
+      "source_sha256": "de5a4baf564c1f76121d15fdabd68ec4e2b545046c22fbb4b209a1ccd11ffaf4"
+    },
+    {
+      "source": "dependencies.json",
+      "exported_as": "dependencies.json",
+      "source_sha256": "c603f81072b3adeca6733588975050772a0e8be7e8c449c893c8f180bc7c75ee"
+    },
+    {
+      "source": "requirements.txt",
+      "exported_as": "requirements.txt",
+      "source_sha256": "8790af822acdd6ec5205452eaa1a16abd930ff6cfbaa41d288f73b50e7d873be"
+    },
+    {
+      "source": "deliverables/animal-explorer-phase1/github/animal-explorer/tools/build.py",
+      "source_sha256": "382e150363bef84ad8ff82b56c7824c055df2c196345151de73d6bc2b1c771c5",
+      "exported_as": "tools/build_android_sdk.py",
+      "license": "Apache-2.0",
+      "adaptation": "SDK-only build helper renamed for phone assistant; no model/media copied"
+    }
+  ],
+  "adaptations": "CLI, documentation, tests and public defaults added in exported copy only; original project unchanged",
+  "third_party_code_vendored": false
+}

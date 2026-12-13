@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "episodes": [
+    {
+      "id": "PA04",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA05",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA06",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA08",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA09",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA10",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA11",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA12",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    },
+    {
+      "id": "PA13",
+      "youtube_url": null,
+      "publication_state": "draft_not_uploaded"
+    }
+  ]
+}
