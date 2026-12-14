@@ -4,12 +4,12 @@
   "owner": "sunhighy-oss",
   "repository_name": "phone-assistant",
   "planned_url": "https://github.com/sunhighy-oss/phone-assistant",
-  "public_url": null,
-  "published": false,
+  "public_url": "https://github.com/sunhighy-oss/phone-assistant",
+  "published": true,
   "scope": "完整Python后台、网页、Android界面及Termux部署、自启、唤醒；其余仓库为同源可独立复用的组件快照。",
   "license": "Apache-2.0 for project code; external components retain their licenses",
   "validation": "passed_with_explicit_limits",
-  "github_actions": "not_run",
+  "github_actions": "not_verified",
   "device_validation": "not_performed_for_this_export",
   "original_app_modified": false,
   "local_tests": {
@@ -23,5 +23,8 @@
   "android_lint": "not_run_sdk_only_build",
   "apk_sha256": "b2be61a7ce38be772ce6ac88bcbd41d15105d59352de234604ab263993cec839",
   "apk_bytes": 53726,
-  "phone_installation": "not_performed"
+  "phone_installation": "not_performed",
+  "release_url": "https://github.com/sunhighy-oss/phone-assistant/releases/tag/v0.1.0",
+  "published_tag": "v0.1.0",
+  "tag_commit": "91e13f4a0d439e1cff51671da7c7a31a7b258a0e"
 }
